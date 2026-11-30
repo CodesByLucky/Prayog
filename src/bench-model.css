@@ -1,0 +1,5 @@
+.bench-model-stage {height:clamp(280px,34vw,430px);background:#e7eee0;}
+.bench-model-stage canvas {width:100%;height:100%;display:block;touch-action:none;cursor:grab;}
+.bench-model-stage.webgl-unavailable {height:130px;background:repeating-linear-gradient(135deg,#edf1e7,#edf1e7 12px,#e8eee1 12px,#e8eee1 24px);}
+.bench-model>p {font-size:13px;color:#426450;padding:9px 12px;background:#f3f6eb;border-top:1px solid #d5e1d1;}
+

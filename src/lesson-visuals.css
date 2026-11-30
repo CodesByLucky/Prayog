@@ -1,0 +1,20 @@
+.lesson-visuals{margin:30px 0 36px;border:1px solid #d9dfd5;border-radius:16px;background:#faf9f3;overflow:hidden;color:#273c3a}
+.lv-heading{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:24px 28px 14px}
+.lv-heading h3{font-size:23px;font-weight:550;letter-spacing:-.6px;line-height:1.22;margin:4px 0 0}
+.lv-kicker{font-size:13px;color:#66796f;margin:0;letter-spacing:.02em}
+.lv-page{font-size:14px;font-variant-numeric:tabular-nums;color:#6b7e73;white-space:nowrap}
+.lv-canvas{margin:0 18px;background:linear-gradient(90deg,#eef0e966 1px,transparent 1px),linear-gradient(#eef0e966 1px,transparent 1px);background-size:24px 24px;border-radius:9px}
+.lv-canvas svg{display:block;width:100%;height:auto;min-height:180px;max-height:350px}
+.lv-controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:12px 28px 0;min-height:40px}
+.lv-controls button,.lv-navigation button{display:inline-flex;align-items:center;justify-content:center;border:1px solid #c8d2c5;background:#fffef8;color:#304d43;border-radius:7px;min-height:40px;padding:9px 13px;font:inherit;font-size:13px;cursor:pointer;transition:background .15s,border-color .15s}
+.lv-controls button:hover,.lv-navigation button:not(:disabled):hover{background:#edf2e8;border-color:#7b9a88}
+.lv-controls button[aria-pressed=true]{background:#e4eee1;border-color:#6b9179;color:#1f5946}
+.lv-controls button:focus-visible,.lv-navigation button:focus-visible,.lv-range input:focus-visible{outline:3px solid #a7ba71;outline-offset:3px}
+.lv-controls>span{flex:1 1 200px;font-size:13px;line-height:1.45;color:#64766a}
+.lv-range{display:flex;align-items:center;gap:12px;font-size:14px}.lv-range input{accent-color:#287569;max-width:150px}.lv-range output{font-variant-numeric:tabular-nums;width:35px}
+.lv-bottom{padding:19px 28px 8px;display:flex;gap:24px;align-items:center;justify-content:space-between}
+.lv-bottom p{font-size:14px;line-height:1.55;margin:0;max-width:670px;color:#4b6054}
+.lv-navigation{display:flex;gap:8px;flex-shrink:0}.lv-navigation button{width:40px;padding:0}.lv-navigation button:disabled{opacity:.35;cursor:default}
+.lv-scope{font-size:12px;line-height:1.5;color:#7b877d;margin:0;padding:5px 28px 21px}
+@media(max-width:650px){.lv-heading{padding:20px 18px 10px}.lv-heading h3{font-size:20px}.lv-canvas{margin:0 6px;overflow-x:auto}.lv-canvas svg{min-width:520px}.lv-controls{margin:10px 18px 0}.lv-bottom{padding:16px 18px 8px;gap:12px;align-items:flex-end}.lv-bottom p{font-size:13px}.lv-scope{padding:5px 18px 18px}.lv-controls button{font-size:12px}.lv-range{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){.lv-controls button,.lv-navigation button{transition:none}}
