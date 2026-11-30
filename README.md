@@ -11,6 +11,14 @@ npm run dev
 
 Open the URL printed by Vite. Run `npm test` for the model, curriculum and voice service tests. Run `npm run build` to produce the static site in `dist/`.
 
+## Run with Docker
+
+```sh
+docker compose up --build
+```
+
+Open `http://localhost:3000`. Set `GROQ_API_KEY` or `WISPR_API_KEY` in `.env` or `.env.local` (see `.env.example`) if you want server-side Groq tutor/transcription or Wispr Flow dictation; both are optional. Override the host port with `PORT=8080 docker compose up`.
+
 ## Study and practise
 
 Open **Workshop** and choose a topic. **Learn** includes diagrams with slide controls and hands-on interactions where appropriate. **Practise** guides the learner through observations. **Review** checks their reasoning. The **Progress** page shows saved work and exports the local practice record.
